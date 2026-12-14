@@ -8,7 +8,10 @@ End-to-end test automation of the InsureHub insurance practice app by JS Testing
 
 
 
-Uploading InsureHub_Automation_Demo.mp4…
+
+https://github.com/user-attachments/assets/df16da34-566f-4d19-9d8f-6bc5ad396762
+
+
 
 
 
